@@ -35,3 +35,6 @@ animevietsub.*,www.animevietsub.*###theme-toggle
 
 # Mangadex Ads
 mangadex.org##.flex.justify-center.mt-4 > .relative.w-full
+
+# Reddit Left Banner
+www.reddit.com##.flex.flex-col.h-\[calc\(100vh-64px-56px\)\].w-\[251px\].m-md.rounded-4.bg-neutral-background-weak.p-md.relative.overflow-hidden
