@@ -1,5 +1,4 @@
 ! Title: Bypass Paywalls Clean filter
-
 ! General
 
 ||amplitude.com^$xmlhttprequest,third-party
